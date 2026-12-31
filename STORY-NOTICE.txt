@@ -1,0 +1,3 @@
+The Still Receiving story and logbook are copyright (c) 2026 Still Receiving
+and not covered by the MIT licence. This includes log.txt and the logbook in
+README.md. Everything else in this theme is under the MIT licence in LICENSE.
